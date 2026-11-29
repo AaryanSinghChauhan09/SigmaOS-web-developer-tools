@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# sigmaos-webdev — SigmaOS browser devtools suite launcher.
+#
+# Launches the best available browser devtools suite binary for the session, forwarding
+# all arguments. Override the candidate list via SIGMAOS_WEBDEV_APPS
+# (colon-separated binary names).
+set -euo pipefail
+
+usage() {
+    cat <<'USAGE'
+sigmaos-webdev — SigmaOS browser devtools suite launcher
+
+Usage: sigmaos-webdev [app-args...]
+
+Candidates (first available wins): firefox-devedition:chromium-browser:google-chrome
+Set SIGMAOS_WEBDEV_APPS="app1:app2" to override.
+USAGE
+}
+
+if [[ "${1:-}" == "-h" || "${1:-}" == "--help" ]]; then
+    usage
+    exit 0
+fi
+
+IFS=':' read -ra apps <<< "${SIGMAOS_WEBDEV_APPS:-firefox-devedition:chromium-browser:google-chrome}"
+for app in "${apps[@]}"; do
+    if command -v "$app" >/dev/null 2>&1; then
+        exec "$app" "$@"
+    fi
+done
+
+echo "[sigmaos-webdev] no browser devtools suite binary found; install one of:" >&2
+printf '  - %s\n' "${apps[@]}" >&2
+exit 1
