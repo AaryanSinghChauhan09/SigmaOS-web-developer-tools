@@ -1,6 +1,6 @@
 ---
 name: sigmaos-web-developer-tools-maintenance
-description: Maintain SigmaOS-web-developer-tools (sigmaos): Browser devtools suite launcher.
+description: "Maintain SigmaOS-web-developer-tools (sigmaos): Browser devtools suite launcher."
 ---
 
 # SigmaOS-web-developer-tools Maintenance & Parity Skill
