@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `webdev_launcher`
 
+## CLI
+
+```
+sigmaos-webdev — SigmaOS browser devtools suite launcher
+
+Usage: sigmaos-webdev [app-args...]
+
+Candidates (first available wins): firefox-devedition:chromium-browser:google-chrome
+Set SIGMAOS_WEBDEV_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
