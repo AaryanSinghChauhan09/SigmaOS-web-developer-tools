@@ -4,7 +4,7 @@ Browser devtools suite launcher.
 
 ## Overview
 
-`SigmaOS-web-developer-tools` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-web-developer-tools` — Browser devtools suite launcher. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
