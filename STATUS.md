@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  webdev_launcher
+- Provides:  `webdev_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
