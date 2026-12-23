@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-webdev"
+name = "SigmaOS-web-developer-tools"
 kind = "cli_tool"
 version = "1.0.0"
 format = "source"
